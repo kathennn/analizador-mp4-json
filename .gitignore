@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+*.analisis.json
+!ejemplo/*.analisis.json
